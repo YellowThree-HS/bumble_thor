@@ -1,0 +1,42 @@
+Task Query: Move closer to the bowl on the left side of the counter
+Direction: forward
+
+Response:
+### Summary of Errors
+No previous errors are provided.
+
+### Scene Description
+The scene is a kitchen with various objects labeled with their respective IDs:
+- Object A: Hanging light fixture on the left side of the image.
+- Object B: Hanging light fixture in the center of the image.
+- Object C: Hanging light fixture on the right side of the image.
+- Object D: Cabinet on the right side of the image.
+- Object E: Hanging light fixture on the left side of the image.
+- Object F: Microwave oven in the center of the image.
+- Object G: Window on the right side of the image.
+- Object H: Cabinet on the right side of the image.
+- Object I: Bowl on the left side of the counter.
+- Object J: Object on the left side of the counter.
+- Object K: Object on the right side of the counter.
+- Object L: Coffee machine on the right side of the counter.
+- Object M: Object on the left side of the counter.
+- Object N: Object on the left side of the counter.
+
+### Effect of Moving/Rotating
+- **Forward**: The robot will move closer to objects in the front (towards the top of the image), making them appear at the bottom of the image.
+- **Backward**: The robot will move away from objects in the front, making them appear farther away towards the top of the image.
+- **Left**: The robot will move to the left side of the image, making objects on the left side move to the right side of the image.
+- **Right**: The robot will move to the right side of the image, making objects on the right side move to the left side of the image.
+- **Rotate_left**: The robot will rotate its view 90 degrees to the left, changing the perspective to see objects currently not visible.
+- **Rotate_right**: The robot will rotate its view 90 degrees to the right, changing the perspective to see objects currently not visible.
+
+### Task Analysis
+The task is to move closer to the bowl on the left side of the counter (Object I). The bowl is already visible on the left side of the image.
+
+### Best Direction to Complete the Task
+To move closer to the bowl (Object I), the robot should move forward.
+
+### JSON Output
+```json
+{"direction_to_move": "forward"}
+```

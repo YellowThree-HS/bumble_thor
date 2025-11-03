@@ -1,0 +1,41 @@
+Task Query: 取苹果放到碗里
+Subtask: Place the apple into the bowl
+Skill: put_object
+
+Response:
+### Scene Description:
+The robot is in a kitchen. The scene contains various objects:
+- **Object A**: Ceiling light fixture, distance 0.00 meters.
+- **Object B**: Ceiling light fixture, distance 0.00 meters.
+- **Object C**: Ceiling light fixture, distance 0.00 meters.
+- **Object D**: Cabinet, distance 0.00 meters.
+- **Object E**: Ceiling light fixture, distance 0.00 meters.
+- **Object F**: Microwave, distance 0.00 meters.
+- **Object G**: Cabinet, distance 0.00 meters.
+- **Object H**: Cabinet, distance 0.00 meters.
+- **Object I**: Bowl, distance 0.00 meters.
+- **Object J**: Apple, distance 0.00 meters.
+- **Object K**: Green bowl, distance 0.00 meters.
+
+### Robot Status:
+The robot is currently holding an apple.
+
+### Task Summary:
+The task is to put the apple into the bowl.
+
+### Analysis:
+The robot is already holding the apple, and the bowl (Object I) is visible in the scene. The bowl is within reach of the robot.
+
+### Sub-task:
+Place the apple into the bowl.
+
+### Skill Execution:
+The robot should use the 'put_object' skill to place the apple into the bowl.
+
+### JSON Response:
+```json
+{
+    "subtask": "Place the apple into the bowl",
+    "skill_name": "put_object"
+}
+```

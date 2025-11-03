@@ -1,0 +1,36 @@
+Task Query: 取苹果放到碗里
+Subtask: Explore the scene to find the apple
+Skill: move
+
+Response:
+### Scene Description:
+The scene shows a blue wall with a door in the center. There are two marked objects on the wall:
+- **Object A**: Located on the left side of the wall, near the ceiling.
+- **Object B**: Located on the right side of the wall, near the ceiling.
+
+Both objects are 0.00 meters away from the robot, indicating they are not physically present in the scene but rather markers on the wall.
+
+### Robot Location:
+The robot is currently in a room with a blue wall and a door. The exact room is not specified, but it is likely a corridor or hallway.
+
+### Task Summary:
+The task is to get an apple and put it in a bowl. Neither the apple nor the bowl is visible in the current scene.
+
+### Plan of Execution:
+1. **Explore the scene to find the apple**:
+   - Use the 'rotate_left' skill to explore the left side of the current scene.
+   - If the apple is not found, use the 'rotate_right' skill to explore the right side of the current scene.
+
+### Analysis of Next Sub-task:
+Since the apple is not visible in the current scene, the robot needs to explore the surroundings to locate the apple. The first step is to rotate the camera view to the left to check if the apple is present in that direction.
+
+### Skill Execution:
+The robot should use the 'move' skill with the 'rotate_left' direction to explore the scene.
+
+### JSON Response:
+```json
+{
+  "subtask": "Explore the scene to find the apple",
+  "skill_name": "move"
+}
+```

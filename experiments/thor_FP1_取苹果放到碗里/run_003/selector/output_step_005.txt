@@ -1,0 +1,31 @@
+Task Query: 取苹果放到碗里
+Subtask: Explore the scene to find the bowl
+Skill: move
+
+Response:
+### Scene Description:
+The image shows a room with blue walls and a marble countertop. There are several objects marked with IDs:
+- Object A: A door on the left wall.
+- Object B: A door on the left wall.
+- Object C: A door on the back wall.
+- Object D: A door on the back wall.
+- Object E: A door on the left wall.
+
+The robot is currently holding an apple.
+
+### Task Summary:
+The task is to put the apple into a bowl. The robot is already holding the apple, so the next step is to find the bowl.
+
+### Analysis:
+Since the bowl is not visible in the current scene, the robot needs to explore the scene to find the bowl. The robot should use the 'move' skill with 'rotate_left' or 'rotate_right' direction to explore the scene.
+
+### Sub-task:
+Explore the scene to find the bowl.
+
+### Skill Execution:
+The robot should rotate to explore the scene and find the bowl.
+
+### JSON Response:
+```json
+{"subtask": "Explore the scene to find the bowl", "skill_name": "move"}
+```

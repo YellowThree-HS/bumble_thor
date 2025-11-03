@@ -1,0 +1,34 @@
+!!python/object/new:easydict.EasyDict
+dictitems:
+  add_selection_history: false
+  continue_on_error: false
+  debug: false
+  exec: true
+  interactive: false
+  method: ours
+  n_skill_selection: 10
+  run_dir: "experiments/thor_FP1_\u53D6\u82F9\u679C\u653E\u5230\u7897\u91CC/run_003"
+  run_vlm: true
+  scene: FloorPlan1
+  skills: &id001
+  - move
+  - pick_up_object
+  - put_object
+  suffix: null
+  task_query: "\u53D6\u82F9\u679C\u653E\u5230\u7897\u91CC"
+  use_gsam: false
+state:
+  add_selection_history: false
+  continue_on_error: false
+  debug: false
+  exec: true
+  interactive: false
+  method: ours
+  n_skill_selection: 10
+  run_dir: "experiments/thor_FP1_\u53D6\u82F9\u679C\u653E\u5230\u7897\u91CC/run_003"
+  run_vlm: true
+  scene: FloorPlan1
+  skills: *id001
+  suffix: null
+  task_query: "\u53D6\u82F9\u679C\u653E\u5230\u7897\u91CC"
+  use_gsam: false
